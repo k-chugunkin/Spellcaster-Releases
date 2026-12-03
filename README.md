@@ -1,3 +1,14 @@
+# Spellcaster v2.3.4 Release Notes
+## Application
+ - new command for DM added: `/random_name` - currently in Beta: Only Greyhawk setting is available and partially Forgotten Realms.
+ - Sources corrected
+
+## Content
+ - D&D Beyond Drops (December 2026) added
+
+### Minor Content changes
+ - Gust spell description corrected
+
 # Spellcaster v2.3.3 Release Notes
 ## Application
 - `/class [class] feature` commands amended to accommodate subclasses without thumbnails
